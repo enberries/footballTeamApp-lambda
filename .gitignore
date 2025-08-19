@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.build/
+dist/
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# Zappa
+.zappa_settings
+.zappa/
+package.zip
+*.zip
+
+# Local tooling
+.python-version

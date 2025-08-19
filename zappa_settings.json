@@ -1,0 +1,44 @@
+{
+  "dev": {
+    "app_function": "run.app",
+    "python_version": "3.11",
+    "aws_region": "eu-west-1",
+    "s3_bucket": "REPLACE_ME-zappa-artifacts-dev",
+    "project_name": "football-team-app",
+    "memory_size": 512,
+    "timeout_seconds": 30,
+    "keep_warm": true,
+    "environment_variables": {
+      "ENV": "development",
+      "FLASK_DEBUG": "1"
+    }
+  },
+  "staging": {
+    "app_function": "run.app",
+    "python_version": "3.11",
+    "aws_region": "eu-west-1",
+    "s3_bucket": "REPLACE_ME-zappa-artifacts-staging",
+    "project_name": "football-team-app",
+    "memory_size": 512,
+    "timeout_seconds": 30,
+    "keep_warm": true,
+    "environment_variables": {
+      "ENV": "staging",
+      "FLASK_DEBUG": "0"
+    }
+  },
+  "prod": {
+    "app_function": "run.app",
+    "python_version": "3.11",
+    "aws_region": "eu-west-1",
+    "s3_bucket": "REPLACE_ME-zappa-artifacts-prod",
+    "project_name": "football-team-app",
+    "memory_size": 512,
+    "timeout_seconds": 30,
+    "keep_warm": true,
+    "environment_variables": {
+      "ENV": "production",
+      "FLASK_DEBUG": "0"
+    }
+  }
+}
